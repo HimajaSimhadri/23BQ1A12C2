@@ -77,6 +77,8 @@ The Campus Notification System enables students to stay informed about critical 
 │   │   │   └── NotificationCard.js
 │   │   ├── hooks
 │   │   │   └── useNotifications.js
+│   │   ├── logger_middleware
+│   │   │   └── logger.js
 │   │   ├── pages
 │   │   │   ├── AllNotificationsPage.js
 │   │   │   └── PriorityInboxPage.js
